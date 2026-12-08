@@ -22,6 +22,6 @@ Tools used: Microsoft Excel
 
 This project helped me understand how to turn raw data into useful business insights. I'm looking forward to building more projects and learning SQL, Power BI and Python next.
 
-GitHub Repository: https://github.com/srushtikhadtar/blinkit_analysis
+ GitHub Repository: https://github.com/srushtikhadtar/blinkit_analysis
 
 #DataAnalytics #Excel #DataAnalysis #DataAnalyst #Blinkit #LearningJourney
